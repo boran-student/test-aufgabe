@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Env & API secrets (never commit)
+.env
+.openai_api_key
+.anthropic_api_key
+openai_api_key.txt
+anthropic_api_key.txt
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional CLI output (keep output/ via .gitkeep)
+output/*.json
