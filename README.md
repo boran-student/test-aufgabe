@@ -41,6 +41,18 @@ Es handelt sich um einen **Prototyp** für eine **Aufgabenstellung zur KI-gestü
    ANTHROPIC_MODEL=claude-3-5-sonnet-latest
    ```
 
+## Test-PDFs (`samples/`)
+
+Im Repository befinden sich **keine** Rechnungs-PDFs — nur der leere Ordner **`samples/`** (über `.gitkeep` versioniert). **Legen Sie Ihre eigenen PDF-Dateien lokal** in diesen Ordner und übergeben Sie beim Aufruf den **Pfad zur Datei**. Dateinamen mit Leerzeichen in Anführungszeichen setzen.
+
+Beispiel, nachdem `meine-rechnung.pdf` in `samples/` liegt:
+
+```bash
+python main.py "samples/meine-rechnung.pdf"
+```
+
+So bleiben mögliche vertrauliche Belege aus dem Git-Verlauf fern; jede Person fügt ihre Testdateien selbst hinzu.
+
 ## Ausführung
 
 Im Projektverzeichnis `primax-invoice-extractor`:
@@ -104,7 +116,7 @@ Fehlende oder unsichere Felder erscheinen als `null`.
 | `models.py` | Pydantic `InvoiceData` |
 | `utils.py` | PDF-Text, Bereinigung, JSON-Reparatur, **Ausgabe-Normalisierung** |
 | `prompts/invoice_extraction_prompt.txt` | Extraktionsanweisungen |
-| `samples/` | Beispiel-PDFs |
+| `samples/` | Eigene Test-PDFs hier ablegen (nicht im Repository enthalten) |
 | `output/` | Optional für `--save` |
 
 ## Hinweis für den produktiven Einsatz

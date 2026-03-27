@@ -32,3 +32,6 @@ Thumbs.db
 
 # Optional CLI output (keep output/ via .gitkeep)
 output/*.json
+
+# Lokale Test-Rechnungen nur lokal (siehe README: samples/)
+samples/*.pdf
